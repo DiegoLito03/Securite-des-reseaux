@@ -1,0 +1,13 @@
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-11 16:26 +0100
+Nmap scan report for 172.22.0.12
+Host is up (0.000018s latency).
+MAC Address: 7A:FA:11:79:75:C8 (Unknown)
+Nmap scan report for 172.22.0.13
+Host is up (0.000023s latency).
+MAC Address: 2A:01:F7:AF:B6:FE (Unknown)
+Nmap scan report for 172.22.0.14
+Host is up (0.000056s latency).
+MAC Address: 56:9C:F5:10:72:BC (Unknown)
+Nmap scan report for 172.22.0.1
+Host is up.
+Nmap done: 256 IP addresses (4 hosts up) scanned in 2.99 seconds

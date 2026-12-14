@@ -1,0 +1,5 @@
+[RESOLU] Admin Registration (3*)
+[RESOLU] Error Handling (1*)
+[RESOLU] Payback Time (3*)
+[RESOLU] View Basket (2*)
+[RESOLU] Exposed Metrics (1*)

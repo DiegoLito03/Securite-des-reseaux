@@ -1,0 +1,2 @@
+COMPTE PIEGE id=25
+email stocke = <iframe src="javascript:alert(`XSS-Diego-HE202573`)">

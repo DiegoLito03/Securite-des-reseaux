@@ -1,0 +1,291 @@
+;
+; Start view _default
+;
+;
+; Cache dump of view '_default' (cache _default)
+;
+; using a 604800 second stale ttl
+$DATE 20261204155229
+; authanswer
+.			1123199	IN NS	a.root-servers.net.
+			1123199	IN NS	b.root-servers.net.
+			1123199	IN NS	c.root-servers.net.
+			1123199	IN NS	d.root-servers.net.
+			1123199	IN NS	e.root-servers.net.
+			1123199	IN NS	f.root-servers.net.
+			1123199	IN NS	g.root-servers.net.
+			1123199	IN NS	h.root-servers.net.
+			1123199	IN NS	i.root-servers.net.
+			1123199	IN NS	j.root-servers.net.
+			1123199	IN NS	k.root-servers.net.
+			1123199	IN NS	l.root-servers.net.
+			1123199	IN NS	m.root-servers.net.
+; authanswer
+			1123199	RRSIG	NS 8 0 518400 (
+					20261224050000 20261211040000 8763 .
+					P/10cR0+D2JtX0v3CpgFe94xImVErbdnDA5a
+					+d13VyKwVzZsjs5WpgnpsT5uMe+5RH4adixu
+					ZgpiovQNFzRAL+Dmkk5kKlWpUz6xOHfjJzQX
+					QqbxKARm7rhs0CkVze57mZegZJfXB3XZb4QT
+					HaT8LGWtbheyGwq0sDsgVQAfka4QahRlRy4E
+					1L+KbyS1TKJwowePbwMmrMVxqdRTFWJxP5AY
+					OXXhRFCcC1dXmhdvsyqtItMbG2gTAD8WtLRy
+					OZhM3nBiTZ8xIiw5kYkT4M9Srrf3DWhuXIn5
+					QokRLHOGcJ6mwTd6tIuZR5i3UZewOu5pd+qh
+					t2HJ+YxzIwH3ZyKdZA== )
+; glue
+net.			777599	NS	a.gtld-servers.net.
+			777599	NS	b.gtld-servers.net.
+			777599	NS	c.gtld-servers.net.
+			777599	NS	d.gtld-servers.net.
+			777599	NS	e.gtld-servers.net.
+			777599	NS	f.gtld-servers.net.
+			777599	NS	g.gtld-servers.net.
+			777599	NS	h.gtld-servers.net.
+			777599	NS	i.gtld-servers.net.
+			777599	NS	j.gtld-servers.net.
+			777599	NS	k.gtld-servers.net.
+			777599	NS	l.gtld-servers.net.
+			777599	NS	m.gtld-servers.net.
+; additional
+			691199	DS	37331 13 2 (
+					2F0BEC2D6F79DFBD1D08FD21A3AF92D0E39A
+					4B9EF1E3F4111FFF282490DA453B )
+; additional
+			691199	RRSIG	DS 8 1 86400 (
+					20261224050000 20261211040000 8763 .
+					v1iHHFLP8updlKyXYDxx41xl/24kiHsIrjPX
+					YnlbBfu5/ZbJ3cmD1E2QkKY6PD3GzDlEy6IZ
+					DLcJZfa3/MOishTVMkS4TO8uIv3Ku5sCzRN1
+					1NxDhVgMyT6mG3vV+gwezZl/nap1h+O5AcJ/
+					PJWiZyLh8nwSuRJpuHBd8TeL6nje99HD7Q4m
+					h77e3lHQwnLLOa9IiypIn2dDbtm9uyaESOaI
+					ztfdnRQcRKRb1RM8CFS9GghbyoeLvdTjyluE
+					FazSXJg0mgrTrtMFi+oK5oImCSv/6VopF0fL
+					RCkBFkKhM1SFPThi6o9tOy4V7uHjhxys8Q/1
+					IkbpqN7YPKpkVR4j7g== )
+; glue
+a.gtld-servers.net.	777599	A	192.5.6.30
+; glue
+			777599	AAAA	2001:503:a83e::2:30
+; glue
+b.gtld-servers.net.	777599	A	192.33.14.30
+; glue
+			777599	AAAA	2001:503:231d::2:30
+; glue
+c.gtld-servers.net.	777599	A	192.26.92.30
+; glue
+			777599	AAAA	2001:503:83eb::30
+; glue
+d.gtld-servers.net.	777599	A	192.31.80.30
+; glue
+			777599	AAAA	2001:500:856e::30
+; glue
+e.gtld-servers.net.	777599	A	192.12.94.30
+; glue
+			777599	AAAA	2001:502:1ca1::30
+; glue
+f.gtld-servers.net.	777599	A	192.35.51.30
+; glue
+			777599	AAAA	2001:503:d414::30
+; glue
+g.gtld-servers.net.	777599	A	192.42.93.30
+; glue
+			777599	AAAA	2001:503:eea3::30
+; glue
+h.gtld-servers.net.	777599	A	192.54.112.30
+; glue
+			777599	AAAA	2001:502:8cc::30
+; glue
+i.gtld-servers.net.	777599	A	192.43.172.30
+; glue
+			777599	AAAA	2001:503:39c1::30
+; glue
+j.gtld-servers.net.	777599	A	192.48.79.30
+; glue
+			777599	AAAA	2001:502:7094::30
+; glue
+k.gtld-servers.net.	777599	A	192.52.178.30
+; glue
+			777599	AAAA	2001:503:d2d::30
+; glue
+l.gtld-servers.net.	777599	A	192.41.162.30
+; glue
+			777599	AAAA	2001:500:d937::30
+; glue
+m.gtld-servers.net.	777599	A	192.55.83.30
+; glue
+			777599	AAAA	2001:501:b1f9::30
+; glue
+a.root-servers.net.	1123199	A	198.41.0.4
+; glue
+			1123199	AAAA	2001:503:ba3e::2:30
+; glue
+b.root-servers.net.	1123199	A	170.247.170.2
+; glue
+			1123199	AAAA	2801:1b8:10::b
+; glue
+c.root-servers.net.	1123199	A	192.33.4.12
+; glue
+			1123199	AAAA	2001:500:2::c
+; glue
+d.root-servers.net.	1123199	A	199.7.91.13
+; glue
+			1123199	AAAA	2001:500:2d::d
+; glue
+e.root-servers.net.	1123199	A	192.203.230.10
+; glue
+			1123199	AAAA	2001:500:a8::e
+; glue
+f.root-servers.net.	1123199	A	192.5.5.241
+; glue
+			1123199	AAAA	2001:500:2f::f
+; glue
+g.root-servers.net.	1123199	A	192.112.36.4
+; glue
+			1123199	AAAA	2001:500:12::d0d
+; glue
+h.root-servers.net.	1123199	A	198.97.190.53
+; glue
+			1123199	AAAA	2001:500:1::53
+; glue
+i.root-servers.net.	1123199	A	192.36.148.17
+; glue
+			1123199	AAAA	2001:7fe::53
+; glue
+j.root-servers.net.	1123199	A	192.58.128.30
+; glue
+			1123199	AAAA	2001:503:c27::2:30
+; glue
+k.root-servers.net.	1123199	A	193.0.14.129
+; glue
+			1123199	AAAA	2001:7fd::1
+; glue
+l.root-servers.net.	1123199	A	199.7.83.42
+; glue
+			1123199	AAAA	2001:500:9f::42
+; glue
+m.root-servers.net.	1123199	A	202.12.27.33
+; glue
+			1123199	AAAA	2001:dc3::35
+;
+; Address database dump
+;
+; [edns success/4096 timeout/1432 timeout/1232 timeout/512 timeout]
+; [plain success/timeout]
+;
+; b.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.33.14.30 [srtt 18011] [flags 00004000] [edns 1/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1800]
+;	2001:503:231d::2:30 [srtt 115530] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; i.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.43.172.30 [srtt 7] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:503:39c1::30 [srtt 14030] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; F.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.5.5.241 [srtt 30] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;	2001:500:2f::f [srtt 109440] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1799]
+; D.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	199.7.91.13 [srtt 20] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;	2001:500:2d::d [srtt 176670] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1799]
+; j.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.48.79.30 [srtt 30] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:502:7094::30 [srtt 50530] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; H.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	198.97.190.53 [srtt 24] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;	2001:500:1::53 [srtt 50580] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1799]
+; f.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.35.51.30 [srtt 13] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:503:d414::30 [srtt 209900] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; A.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	198.41.0.4 [srtt 0] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;	2001:503:ba3e::2:30 [srtt 62400] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1799]
+; E.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.203.230.10 [srtt 9] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;	2001:500:a8::e [srtt 256760] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1799]
+; c.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.26.92.30 [srtt 11] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:503:83eb::30 [srtt 90330] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; g.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.42.93.30 [srtt 3] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:503:eea3::30 [srtt 79220] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; a.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.5.6.30 [srtt 17] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:503:a83e::2:30 [srtt 214810] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; e.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.12.94.30 [srtt 9] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:502:1ca1::30 [srtt 109170] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; J.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.58.128.30 [srtt 16] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;	2001:503:c27::2:30 [srtt 68380] [flags 00000000] [edns 0/4/4/4/4] [plain 0/0] [ttl 1799]
+; C.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.33.4.12 [srtt 81265] [flags 00004000] [edns 2/0/0/0/0] [plain 0/0] [udpsize 512] [cookie=9b5d06af630a662d010000006b1c1c3bcc2fd116d8355de7] [ttl 1799]
+;	2001:500:2::c [srtt 156480] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1799]
+; hugh.ns.cloudflare.com [v4 not_found] [v6 unexpected]
+; betty.ns.cloudflare.com [v4 not_found] [v6 unexpected]
+; h.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.54.112.30 [srtt 12] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:502:8cc::30 [srtt 42510] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; B.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	170.247.170.2 [srtt 5] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0]
+;	2801:1b8:10::b [srtt 111640] [flags 00000000] [edns 0/4/4/4/4] [plain 0/0] [ttl 1800]
+; L.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	199.7.83.42 [srtt 30] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;	2001:500:9f::42 [srtt 229730] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1799]
+; K.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	193.0.14.129 [srtt 19] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;	2001:7fd::1 [srtt 114960] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1799]
+; l.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.41.162.30 [srtt 14] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:500:d937::30 [srtt 206730] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; G.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.112.36.4 [srtt 1] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;	2001:500:12::d0d [srtt 58890] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1799]
+; k.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.52.178.30 [srtt 28] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:503:d2d::30 [srtt 4750] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; I.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.36.148.17 [srtt 14] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;	2001:7fe::53 [srtt 202400] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1799]
+; m.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.55.83.30 [srtt 24] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:501:b1f9::30 [srtt 195380] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+; M.ROOT-SERVERS.NET [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	202.12.27.33 [srtt 24] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;	2001:dc3::35 [srtt 141350] [flags 00000000] [edns 0/4/4/4/4] [plain 0/0] [ttl 1799]
+; d.gtld-servers.net [v4 TTL 9] [v6 TTL 9] [v4 success] [v6 success]
+;	192.31.80.30 [srtt 14] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1800]
+;	2001:500:856e::30 [srtt 94920] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1799]
+;
+; Unassociated entries
+;
+;	2001:500:200::b [srtt 132960] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1799]
+;	199.9.14.201 [srtt 27] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1799]
+;
+; Bad cache
+;
+;
+; SERVFAIL cache
+;
+;
+; Start view _bind
+;
+;
+; Cache dump of view '_bind' (cache _bind)
+;
+; using a 604800 second stale ttl
+$DATE 20261204155229
+;
+; Address database dump
+;
+; [edns success/4096 timeout/1432 timeout/1232 timeout/512 timeout]
+; [plain success/timeout]
+;
+;
+; Unassociated entries
+;
+;
+; Bad cache
+;
+;
+; SERVFAIL cache
+;
+; Dump complete

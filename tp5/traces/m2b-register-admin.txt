@@ -1,0 +1,2 @@
+{"status":"success","data":{"username":"","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/defaultAdmin.png","isActive":true,"id":26,"email":"diego-admin@test.local","role":"admin","updatedAt":"2026-12-11T16:10:25.714Z","createdAt":"2026-12-11T16:10:25.714Z","deletedAt":null}}
+[HTTP 201]

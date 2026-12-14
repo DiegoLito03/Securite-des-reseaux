@@ -1,0 +1,1 @@
+CONNEXION OK (port 23 atteignable)

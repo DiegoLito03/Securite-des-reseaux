@@ -1,0 +1,2 @@
+QR code (qr.png) decode avec zbarimg / opencv :
+WIFI:S:ACME-Guest;T:WPA;P:ACME{qr_code_scanne};;

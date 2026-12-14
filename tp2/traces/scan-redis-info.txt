@@ -1,0 +1,25 @@
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-11 16:26 +0100
+Nmap scan report for 172.21.0.13
+Host is up (0.000053s latency).
+
+PORT     STATE SERVICE
+6379/tcp open  redis
+| redis-info: 
+|   Version: 7.4.11
+|   Operating System: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+|   Architecture: 64 bits
+|   Process ID: 1
+|   Used CPU (sys): 0.128459
+|   Used CPU (user): 0.249558
+|   Connected clients: 1
+|   Connected slaves: 0
+|   Used memory: 990.11K
+|   Role: master
+|   Bind addresses: 
+|     *
+|     -::*
+|   Client connections: 
+|_    172.21.0.1
+MAC Address: AA:45:27:65:36:4B (Unknown)
+
+Nmap done: 1 IP address (1 host up) scanned in 0.64 seconds

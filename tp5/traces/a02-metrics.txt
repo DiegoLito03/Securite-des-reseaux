@@ -1,0 +1,8 @@
+# HELP juiceshop_llm_input_tokens_total Number of total input tokens processed
+# HELP juiceshop_llm_input_tokens Number of input tokens processed
+# HELP juiceshop_llm_output_tokens_total Number of total output tokens processed
+# HELP juiceshop_llm_output_tokens Number of output tokens processed
+# HELP juiceshop_llm_tool_calls_total Number of tool calls made
+# HELP file_uploads_count Total number of successful file uploads grouped by file type.
+# HELP file_upload_errors Total number of failed file uploads grouped by file type.
+# HELP http_requests_count Total HTTP request count grouped by status code.

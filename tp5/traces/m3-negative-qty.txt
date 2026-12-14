@@ -1,0 +1,2 @@
+{"status":"success","data":{"ProductId":1,"BasketId":6,"id":9,"quantity":-100,"createdAt":"2026-12-11T16:10:25.805Z","updatedAt":"2026-12-11T16:10:25.866Z"}}
+[HTTP 200]

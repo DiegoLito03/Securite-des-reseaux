@@ -1,0 +1,28 @@
+Trying 10.9.0.6...
+Connected to 10.9.0.6.
+Escape character is '^]'.
+Ubuntu 20.04.1 LTS
+d2ab8b9336ad login: seed
+Password: 
+Welcome to Ubuntu 20.04.1 LTS (GNU/Linux 6.18.58.1-microsoft-standard-WSL2 x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+This system has been minimized by removing packages and content that are
+not required on a system that users do not log into.
+
+To restore this content, you can run the 'unminimize' command.
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+seed@d2ab8b9336ad:~$ id; hostname
+uid=1000(seed) gid=1000(seed) groups=1000(seed)
+d2ab8b9336ad
+seed@d2ab8b9336ad:~$ Connection closed by foreign host.

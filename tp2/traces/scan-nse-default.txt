@@ -1,0 +1,22 @@
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-11 16:26 +0100
+Nmap scan report for 172.21.0.10
+Host is up (0.000010s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+80/tcp open  http
+| http-methods: 
+|_  Potentially risky methods: TRACE
+|_http-title: WebServer
+MAC Address: 86:DB:92:42:D8:CF (Unknown)
+
+Nmap scan report for 172.21.0.11
+Host is up (0.000012s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+22/tcp open  ssh
+| ssh-hostkey: 
+|   256 9e:76:bf:d7:9d:23:c1:f3:fe:67:98:c4:60:db:08:44 (ECDSA)
+|_  256 83:85:f2:8a:eb:75:75:cb:89:5b:22:1a:8e:ff:81:18 (ED25519)
+MAC Address: B6:7A:8D:0F:FE:D5 (Unknown)
+
+Nmap done: 2 IP addresses (2 hosts up) scanned in 0.99 seconds

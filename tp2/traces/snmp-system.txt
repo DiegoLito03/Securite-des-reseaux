@@ -1,0 +1,7 @@
+iso.3.6.1.2.1.1.1.0 = STRING: "Cisco IOS Software, ENUM-2901 Software (15.7(3)M3), RELEASE SOFTWARE (fc2). Technical Support: http://www.cisco.com/techsupport. Copyright (c) 1986-2018 by Cisco Systems, Inc. Compiled Mon 30-Jul-18 09:15 by mcpre"
+iso.3.6.1.2.1.1.2.0 = OID: iso.3.6.1.4.1.9.1.1045
+iso.3.6.1.2.1.1.3.0 = Timeticks: (684512340) 79 days, 5:25:23.40
+iso.3.6.1.2.1.1.4.0 = STRING: "noc@enum.lab"
+iso.3.6.1.2.1.1.5.0 = STRING: "enum-edge-router-01"
+iso.3.6.1.2.1.1.6.0 = STRING: "HQ Datacenter - Rack 12 - Edge Rack"
+iso.3.6.1.2.1.1.7.0 = INTEGER: 78

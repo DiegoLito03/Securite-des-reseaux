@@ -1,0 +1,8 @@
+--- /var/cache/bind/dump.db ---
+example.net.		777567	NS	hugh.ns.cloudflare.com.
+www.example.net.	605067	A	104.20.21.8
+					20261212165228 20261210145228 34505 example.net.
+--- /var/cache/bind/dump.db ---
+example.net.		777567	NS	hugh.ns.cloudflare.com.
+www.example.net.	605067	A	104.20.21.8
+					20261212165228 20261210145228 34505 example.net.

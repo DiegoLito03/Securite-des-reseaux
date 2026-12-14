@@ -1,0 +1,18 @@
+
+; <<>> DiG 9.16.1-Ubuntu <<>> +time +tries www.example.net
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 63553
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+; COOKIE: 266a6da6ab51bc81010000006b1c1c3aad83bb5f97c7fdc6 (good)
+;; QUESTION SECTION:
+;www.example.net.		IN	A
+
+;; Query time: 0 msec
+;; SERVER: 10.9.0.53#53(10.9.0.53)
+;; WHEN: Fri Dec 11 15:52:26 UTC 2026
+;; MSG SIZE  rcvd: 72
+

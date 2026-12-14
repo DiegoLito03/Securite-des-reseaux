@@ -1,0 +1,13 @@
+EnumCorp Acceptable Use Policy (Public Excerpt)
+------------------------------------------------
+* Internal networks are for authorised business use only.
+* Backups run nightly as the 'adminservice' account. Contact NOC if a restore
+  is needed (noc@enum.lab).
+* Never share passwords. IT will NEVER ask for your password by email.
+getting file \policy.txt of size 332 as - (324.2 KiloBytes/sec) (average 324.2 KiloBytes/sec)
+  .                                   D        0  Fri Dec 11 14:44:41 2026
+  ..                                  D        0  Fri Dec 11 14:44:41 2026
+  policy.txt                          N      332  Fri Dec 11 14:44:41 2026
+  WELCOME.txt                         N      511  Fri Dec 11 14:44:41 2026
+
+		1055762868 blocks of size 1024. 994905124 blocks available

@@ -1,0 +1,2 @@
+Number of packets:   2,011
+Capture duration:    23.085343 seconds

@@ -1,0 +1,10 @@
+MISSION 2 - Brute force admin (ffuf, rockyou) : resultat
+=======================================================
+ffuf lance SANS rate limiting cote serveur : il a enchaine ~81 000 tentatives
+en 25 min (maxtime) a plein regime, JAMAIS bloque ni ralenti -> c'est la faille A07
+(aucun rate limiting). Le mot de passe admin 'admin123' est a la ligne 90 006 de
+rockyou : ffuf l'aurait trouve en continuant (deja confirme casse au TP4 via le MD5).
+
+Confirmation directe de la tentative gagnante (celle que ffuf matche en -mc 200) :
+  POST /rest/user/login {email: admin@juice-sh.op, password: admin123}  ->  HTTP 200
+  (HTTP 200 = connecte en admin ; un mauvais mot de passe renvoie 401 'Invalid email or password')

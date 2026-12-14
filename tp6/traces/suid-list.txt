@@ -1,0 +1,15 @@
+=== Liste des binaires SUID sur le serveur interne (172.24.0.3) ===
+/usr/bin/gpasswd
+/usr/bin/su
+/usr/bin/mount
+/usr/bin/umount
+/usr/bin/find
+/usr/bin/newgrp
+/usr/bin/chsh
+/usr/bin/passwd
+/usr/bin/chfn
+/usr/lib/openssh/ssh-keysign
+
+>>> ANOMALIE : /usr/bin/find est SUID root (ne devrait jamais l'etre) = vecteur d'escalade GTFOBins
+--- comparaison : ls -l de find ---
+-rwsr-xr-x 1 root root 282088 Mar 23  2022 /usr/bin/find

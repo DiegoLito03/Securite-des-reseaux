@@ -1,0 +1,6 @@
+?:admin123
+?:ncc-1701
+?:demo
+?:private
+
+4 password hashes cracked, 20 left

